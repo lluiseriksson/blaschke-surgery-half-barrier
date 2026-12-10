@@ -1,0 +1,19 @@
+import BlaschkeSurgeryHalf
+
+#print axioms BlaschkeSurgeryHalf.surgery_degree_conservation
+#print axioms BlaschkeSurgeryHalf.surgery_zero_count_contradiction
+#print axioms BlaschkeSurgeryHalf.surgery_kernel_cancellation
+#print axioms BlaschkeSurgeryHalf.one_minus_joukowsky_sq
+#print axioms BlaschkeSurgeryHalf.blaschke_unit_circle_modulus
+#print axioms BlaschkeSurgeryHalf.grotzsch_conformal_sum_diff
+#print axioms BlaschkeSurgeryHalf.mu_strictly_decreasing
+#print axioms BlaschkeSurgeryHalf.krawtchouk_majorant_step
+#print axioms BlaschkeSurgeryHalf.mu_star_R2_bracket
+#print axioms BlaschkeSurgeryHalf.continuous_surgery_breaks_half
+#print axioms BlaschkeSurgeryHalf.discrete_49_100_dominance_chain
+#print axioms BlaschkeSurgeryHalf.quantum_query_breaks_inv_sqrt2
+#print axioms BlaschkeSurgeryHalf.bs_to_exact_quantum_transfer
+#print axioms BlaschkeSurgeryHalf.bs_to_sensitivity_quartic_transfer
+#print axioms BlaschkeSurgeryHalf.continuous_quantum_query_gt_717_1000
+#print axioms BlaschkeSurgeryHalf.hyperbolic_offset_positive
+#print axioms BlaschkeSurgeryHalf.interior_y5_lower_bound
